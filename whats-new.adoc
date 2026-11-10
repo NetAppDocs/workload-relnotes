@@ -63,8 +63,3 @@ include::_whatsnew/2026-08-30_workload-databases.adoc[leveloffset=+1]
 include::_include/workload-setup-admin.adoc[]
 include::_whatsnew/2026-08-30_workload-setup-admin.adoc[leveloffset=+1]
 
-## 11 August 2026 
-
-include::_include/workload-fsx-ontap.adoc[]
-include::_whatsnew/2026-08-11_workload-fsx-ontap.adoc[leveloffset=+1]
-
