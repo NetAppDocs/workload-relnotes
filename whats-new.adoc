@@ -18,6 +18,8 @@ include::_include/workload-fsx-ontap.adoc[]
 include::_whatsnew/2026-11-26_workload-fsx-ontap.adoc[leveloffset=+1]
 include::_include/workload-setup-admin.adoc[]
 include::_whatsnew/2026-11-26_workload-setup-admin.adoc[leveloffset=+1]
+include::_include/workload-eda.adoc[]
+include::_whatsnew/2026-11-26_workload-eda.adoc[leveloffset=+1]
 
 ## 02 November 2026 
 
