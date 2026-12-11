@@ -4,6 +4,7 @@ Workload Factory now includes the following recommendations for storage VM name 
 *DNS and LDAP server redundancy*: Recommends at least two DNS servers on storage VMs that use DNS, and at least two LDAP servers on storage VMs that use LDAP. A single server failure can block name resolution, domain authentication, or NFS access.
 
 === Volumes explorer enhancements
+Workload Factory now includes the following enhancements for Volumes explorer.
 
 ==== New Volumes explorer table columns
 The Volumes explorer table includes the following new columns:
